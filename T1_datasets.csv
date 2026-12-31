@@ -1,4 +1,0 @@
-dataset,instances_raw,instances_used,features,numeric,categorical,missing_values,duplicate_rows,positive_rate,train,test,mean_abs_corr,share_corr_above_0_7
-Adult Income,48842,10000,12,5,7,6465,6374,0.2393,8000,2000,0.09331992053096588,0.0
-German Credit,1000,1000,20,7,13,0,0,0.3,800,200,0.07937897972375492,0.0
-Breast Cancer,569,569,30,30,0,0,0,0.37258347978910367,455,114,0.4237861315808461,0.17011494252873563
