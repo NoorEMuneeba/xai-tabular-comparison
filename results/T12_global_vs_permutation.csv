@@ -1,0 +1,40 @@
+dataset,model,method,spearman_with_permutation,top5_with_permutation,top5_features,top5_permutation
+Adult Income,LR,LIME,0.6923076923076924,0.8,capital-gain; capital-loss; marital-status; education-num; hours-per-week,marital-status; education-num; capital-gain; relationship; hours-per-week
+Adult Income,LR,KernelSHAP,0.9160839160839163,0.6,marital-status; education-num; capital-gain; age; occupation,marital-status; education-num; capital-gain; relationship; hours-per-week
+Adult Income,RF,LIME,0.8181818181818183,0.6,capital-gain; education-num; capital-loss; relationship; hours-per-week,relationship; capital-gain; education-num; age; marital-status
+Adult Income,RF,KernelSHAP,0.9370629370629372,1.0,education-num; relationship; capital-gain; marital-status; age,relationship; capital-gain; education-num; age; marital-status
+Adult Income,RF,TreeSHAP,0.9370629370629372,1.0,education-num; relationship; capital-gain; marital-status; age,relationship; capital-gain; education-num; age; marital-status
+Adult Income,GB,LIME,0.9090909090909092,0.8,capital-gain; relationship; hours-per-week; capital-loss; education-num,relationship; capital-gain; age; education-num; hours-per-week
+Adult Income,GB,KernelSHAP,0.9580419580419581,1.0,relationship; education-num; capital-gain; age; hours-per-week,relationship; capital-gain; age; education-num; hours-per-week
+Adult Income,GB,TreeSHAP,0.9440559440559443,0.8,relationship; education-num; capital-gain; age; occupation,relationship; capital-gain; age; education-num; hours-per-week
+Adult Income,MLP,LIME,0.7342657342657343,0.6,capital-gain; capital-loss; education-num; hours-per-week; marital-status,capital-gain; education-num; marital-status; age; relationship
+Adult Income,MLP,KernelSHAP,0.9930069930069931,1.0,capital-gain; education-num; marital-status; age; relationship,capital-gain; education-num; marital-status; age; relationship
+Adult Income,EBM,LIME,0.7972027972027973,0.6,capital-gain; marital-status; education-num; hours-per-week; capital-loss,age; capital-gain; marital-status; education-num; relationship
+Adult Income,EBM,KernelSHAP,0.8951048951048951,1.0,capital-gain; education-num; marital-status; age; relationship,age; capital-gain; marital-status; education-num; relationship
+Adult Income,EBM,EBM native,0.9230769230769231,0.8,age; capital-gain; marital-status; education-num; hours-per-week,age; capital-gain; marital-status; education-num; relationship
+German Credit,LR,LIME,0.24511278195488717,0.2,checking_status; other_payment_plans; savings_status; installment_commitment; num_dependents,checking_status; duration; credit_history; purpose; credit_amount
+German Credit,LR,KernelSHAP,0.593984962406015,0.6,checking_status; duration; savings_status; installment_commitment; credit_history,checking_status; duration; credit_history; purpose; credit_amount
+German Credit,RF,LIME,0.6120300751879698,0.6,checking_status; duration; other_payment_plans; savings_status; credit_amount,checking_status; duration; credit_amount; purpose; age
+German Credit,RF,KernelSHAP,0.5849624060150376,0.8,checking_status; duration; purpose; savings_status; credit_amount,checking_status; duration; credit_amount; purpose; age
+German Credit,RF,TreeSHAP,0.5849624060150376,0.8,checking_status; duration; purpose; savings_status; credit_amount,checking_status; duration; credit_amount; purpose; age
+German Credit,GB,LIME,0.6105263157894737,0.6,checking_status; duration; other_payment_plans; credit_amount; savings_status,checking_status; credit_amount; duration; credit_history; purpose
+German Credit,GB,KernelSHAP,0.6992481203007518,0.8,checking_status; duration; credit_amount; savings_status; purpose,checking_status; credit_amount; duration; credit_history; purpose
+German Credit,GB,TreeSHAP,0.7187969924812029,1.0,checking_status; duration; credit_amount; purpose; credit_history,checking_status; credit_amount; duration; credit_history; purpose
+German Credit,MLP,LIME,0.39097744360902253,0.4,num_dependents; checking_status; savings_status; purpose; other_payment_plans,checking_status; purpose; credit_history; duration; credit_amount
+German Credit,MLP,KernelSHAP,0.6466165413533834,0.6,checking_status; savings_status; duration; purpose; installment_commitment,checking_status; purpose; credit_history; duration; credit_amount
+German Credit,EBM,LIME,0.43851074932600026,0.4,checking_status; duration; foreign_worker; savings_status; other_payment_plans,checking_status; credit_amount; duration; credit_history; purpose
+German Credit,EBM,KernelSHAP,0.5227529515978905,0.8,checking_status; duration; savings_status; credit_amount; purpose,checking_status; credit_amount; duration; credit_history; purpose
+German Credit,EBM,EBM native,0.5250094391587447,0.8,checking_status; duration; savings_status; credit_amount; purpose,checking_status; credit_amount; duration; credit_history; purpose
+Breast Cancer,LR,LIME,0.7075314316782071,0.6,worst texture; radius error; worst symmetry; mean concave points; area error,worst symmetry; worst texture; worst concavity; mean concave points; worst concave points
+Breast Cancer,LR,KernelSHAP,0.7627099835826711,0.4,worst texture; mean concave points; radius error; worst radius; worst area,worst symmetry; worst texture; worst concavity; mean concave points; worst concave points
+Breast Cancer,RF,LIME,0.7806451612903226,0.8,worst area; worst concave points; worst radius; worst perimeter; area error,worst concave points; worst area; worst radius; worst perimeter; mean concave points
+Breast Cancer,RF,KernelSHAP,0.7971078976640712,1.0,worst area; worst concave points; worst radius; worst perimeter; mean concave points,worst concave points; worst area; worst radius; worst perimeter; mean concave points
+Breast Cancer,RF,TreeSHAP,0.7953281423804226,1.0,worst area; worst concave points; worst radius; worst perimeter; mean concave points,worst concave points; worst area; worst radius; worst perimeter; mean concave points
+Breast Cancer,GB,LIME,0.6680807698266059,0.8,worst concave points; area error; worst area; worst concavity; mean concave points,worst concave points; worst area; worst concavity; area error; worst perimeter
+Breast Cancer,GB,KernelSHAP,0.6720946062274333,0.8,worst concave points; area error; worst area; mean concave points; worst perimeter,worst concave points; worst area; worst concavity; area error; worst perimeter
+Breast Cancer,GB,TreeSHAP,0.7031802938134113,0.8,worst concave points; area error; worst area; mean concave points; worst perimeter,worst concave points; worst area; worst concavity; area error; worst perimeter
+Breast Cancer,MLP,LIME,0.5413885314273688,0.6,worst perimeter; perimeter error; worst radius; worst compactness; mean concave points,worst perimeter; worst compactness; worst radius; worst concavity; mean radius
+Breast Cancer,MLP,KernelSHAP,0.5823320126368368,0.6,worst perimeter; worst radius; worst compactness; mean concave points; mean area,worst perimeter; worst compactness; worst radius; worst concavity; mean radius
+Breast Cancer,EBM,LIME,0.36062291434927696,0.6,area error; worst texture; worst concavity; mean texture; worst perimeter,worst concavity; worst perimeter; area error; worst concave points; worst smoothness
+Breast Cancer,EBM,KernelSHAP,0.5408231368186874,0.8,area error; worst perimeter; worst concavity; worst concave points; mean concave points,worst concavity; worst perimeter; area error; worst concave points; worst smoothness
+Breast Cancer,EBM,EBM native,0.403781979977753,0.6,area error; worst texture; worst concavity; worst perimeter; mean texture,worst concavity; worst perimeter; area error; worst concave points; worst smoothness
