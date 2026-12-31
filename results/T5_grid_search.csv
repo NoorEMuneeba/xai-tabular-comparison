@@ -1,0 +1,73 @@
+dataset,model,params,cv_auc,cv_sd
+Adult Income,LR,"{""clf__C"": 0.01}",0.8936452897229721,0.007780521829709788
+Adult Income,LR,"{""clf__C"": 0.1}",0.8978999838245947,0.005886461889168249
+Adult Income,LR,"{""clf__C"": 1}",0.8971084335018116,0.005018786270826134
+Adult Income,LR,"{""clf__C"": 10}",0.8960155439999868,0.0046387793621807194
+Adult Income,RF,"{""max_depth"": 5, ""min_samples_leaf"": 1}",0.8981103967680557,0.006106960888369458
+Adult Income,RF,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.8982008133168812,0.005947485127759097
+Adult Income,RF,"{""max_depth"": 10, ""min_samples_leaf"": 1}",0.9063336692764518,0.005848678671786526
+Adult Income,RF,"{""max_depth"": 10, ""min_samples_leaf"": 5}",0.9061409337479166,0.006031603912417257
+Adult Income,RF,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.8869658315567286,0.007353277118595602
+Adult Income,RF,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9051836595110807,0.005339858401830194
+Adult Income,GB,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 100}",0.9000879643509261,0.0070506815016440376
+Adult Income,GB,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 200}",0.9058420255840633,0.007125106993147968
+Adult Income,GB,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 100}",0.9050728446611391,0.007339283483487359
+Adult Income,GB,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 200}",0.9097828819446946,0.00725768671148744
+Adult Income,GB,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 100}",0.9065722134484824,0.007453847346621492
+Adult Income,GB,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 200}",0.9101686300000937,0.0061393125196705315
+Adult Income,GB,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100}",0.9101495093204361,0.006852781440113888
+Adult Income,GB,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200}",0.9115539736038389,0.007255367370391697
+Adult Income,MLP,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [32]}",0.8971532736782685,0.005776091982967438
+Adult Income,MLP,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [64, 32]}",0.902242263857348,0.006007200797311981
+Adult Income,MLP,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [32]}",0.8975460719132935,0.005827109432711425
+Adult Income,MLP,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [64, 32]}",0.9022908727662896,0.005962781382633677
+Adult Income,EBM,"{""interactions"": 0}",0.9149569202726573,0.005706986819284924
+Adult Income,EBM,"{""interactions"": 10}",0.9143717685674734,0.005688380239414519
+German Credit,LR,"{""clf__C"": 0.01}",0.7750744047619048,0.04164646619172511
+German Credit,LR,"{""clf__C"": 0.1}",0.7838169642857145,0.05017764136042811
+German Credit,LR,"{""clf__C"": 1}",0.7705729166666666,0.05348644155717658
+German Credit,LR,"{""clf__C"": 10}",0.7603050595238094,0.056587695306782204
+German Credit,RF,"{""max_depth"": 5, ""min_samples_leaf"": 1}",0.7770461309523811,0.04112076622757829
+German Credit,RF,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.7767113095238095,0.042493620667600124
+German Credit,RF,"{""max_depth"": 10, ""min_samples_leaf"": 1}",0.7885044642857143,0.04002620055188012
+German Credit,RF,"{""max_depth"": 10, ""min_samples_leaf"": 5}",0.787983630952381,0.04447612714446898
+German Credit,RF,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.7828125000000001,0.043398909443544326
+German Credit,RF,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.7885416666666666,0.04074083678302966
+German Credit,GB,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 100}",0.7675223214285716,0.0399678339264061
+German Credit,GB,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 200}",0.7741815476190476,0.0334815228117191
+German Credit,GB,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 100}",0.7744419642857143,0.028547973693634918
+German Credit,GB,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 200}",0.7772693452380952,0.024679118511066724
+German Credit,GB,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 100}",0.7746651785714287,0.03225997766219916
+German Credit,GB,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 200}",0.7720238095238096,0.027645549618165975
+German Credit,GB,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100}",0.7713169642857143,0.018469249322282392
+German Credit,GB,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200}",0.7674851190476192,0.023290889235166527
+German Credit,MLP,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [32]}",0.756361607142857,0.04072945482438908
+German Credit,MLP,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [64, 32]}",0.7607142857142857,0.04618726162031651
+German Credit,MLP,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [32]}",0.7562872023809524,0.040850416553089665
+German Credit,MLP,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [64, 32]}",0.7593377976190476,0.04589685345031553
+German Credit,EBM,"{""interactions"": 0}",0.7848214285714286,0.039194328289627725
+German Credit,EBM,"{""interactions"": 10}",0.7822172619047618,0.04287247963634305
+Breast Cancer,LR,"{""clf__C"": 0.01}",0.991124871001032,0.008981293177310478
+Breast Cancer,LR,"{""clf__C"": 0.1}",0.9949432404540763,0.005599446838493512
+Breast Cancer,LR,"{""clf__C"": 1}",0.9957688338493291,0.004665698474904977
+Breast Cancer,LR,"{""clf__C"": 10}",0.9943240454076367,0.0036045921974350737
+Breast Cancer,RF,"{""max_depth"": 5, ""min_samples_leaf"": 1}",0.9882352941176471,0.007787265007188262
+Breast Cancer,RF,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.9874097007223941,0.006457992919365093
+Breast Cancer,RF,"{""max_depth"": 10, ""min_samples_leaf"": 1}",0.9889576883384933,0.006766041986854896
+Breast Cancer,RF,"{""max_depth"": 10, ""min_samples_leaf"": 5}",0.987719298245614,0.00655456945642949
+Breast Cancer,RF,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9889060887512902,0.006733696704957603
+Breast Cancer,RF,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.987719298245614,0.00655456945642949
+Breast Cancer,GB,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 100}",0.989576883384933,0.005832351352299176
+Breast Cancer,GB,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 200}",0.9913312693498451,0.005532476843624442
+Breast Cancer,GB,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 100}",0.9879256965944272,0.005942695582616335
+Breast Cancer,GB,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 200}",0.9907120743034057,0.00633646292384266
+Breast Cancer,GB,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 100}",0.9909184726522188,0.0060139534713450835
+Breast Cancer,GB,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 200}",0.9931888544891642,0.005366357069143431
+Breast Cancer,GB,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100}",0.9908152734778122,0.005522843409807938
+Breast Cancer,GB,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200}",0.9912280701754387,0.005727321744277259
+Breast Cancer,MLP,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [32]}",0.9746130030959753,0.016292401132603385
+Breast Cancer,MLP,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [64, 32]}",0.9820433436532507,0.015283933609088503
+Breast Cancer,MLP,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [32]}",0.9746130030959753,0.016292401132603385
+Breast Cancer,MLP,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [64, 32]}",0.9820433436532507,0.015283933609088503
+Breast Cancer,EBM,"{""interactions"": 0}",0.9974200206398349,0.001422502451196048
+Breast Cancer,EBM,"{""interactions"": 10}",0.9971104231166151,0.0017755057310716866
