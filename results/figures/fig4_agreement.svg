@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 215" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="middle">
+<rect width="720" height="215" fill="#ffffff"/>
+<text x="255" y="20">Top-5 feature agreement</text>
+<text x="104" y="63" text-anchor="end">Adult Income</text>
+<rect x="110" y="34" width="58" height="50" fill="#2d82e1"/>
+<text x="139" y="63" fill="#ffffff">0.65</text>
+<rect x="168" y="34" width="58" height="50" fill="#2980e1"/>
+<text x="197" y="63" fill="#ffffff">0.66</text>
+<rect x="226" y="34" width="58" height="50" fill="#247adc"/>
+<text x="255" y="63" fill="#ffffff">0.68</text>
+<rect x="284" y="34" width="58" height="50" fill="#3285e3"/>
+<text x="313" y="63" fill="#ffffff">0.63</text>
+<rect x="342" y="34" width="58" height="50" fill="#247bde"/>
+<text x="371" y="63" fill="#ffffff">0.68</text>
+<text x="104" y="113" text-anchor="end">German Credit</text>
+<rect x="110" y="84" width="58" height="50" fill="#549be9"/>
+<text x="139" y="113" fill="#191919">0.53</text>
+<rect x="168" y="84" width="58" height="50" fill="#3b8be4"/>
+<text x="197" y="113" fill="#ffffff">0.60</text>
+<rect x="226" y="84" width="58" height="50" fill="#277ee0"/>
+<text x="255" y="113" fill="#ffffff">0.66</text>
+<rect x="284" y="84" width="58" height="50" fill="#428fe6"/>
+<text x="313" y="113" fill="#ffffff">0.58</text>
+<rect x="342" y="84" width="58" height="50" fill="#3b8be4"/>
+<text x="371" y="113" fill="#ffffff">0.60</text>
+<text x="104" y="163" text-anchor="end">Breast Cancer</text>
+<rect x="110" y="134" width="58" height="50" fill="#3b8be4"/>
+<text x="139" y="163" fill="#ffffff">0.60</text>
+<rect x="168" y="134" width="58" height="50" fill="#2479db"/>
+<text x="197" y="163" fill="#ffffff">0.69</text>
+<rect x="226" y="134" width="58" height="50" fill="#1f6cc6"/>
+<text x="255" y="163" fill="#ffffff">0.76</text>
+<rect x="284" y="134" width="58" height="50" fill="#277fe0"/>
+<text x="313" y="163" fill="#ffffff">0.66</text>
+<rect x="342" y="134" width="58" height="50" fill="#277ee0"/>
+<text x="371" y="163" fill="#ffffff">0.66</text>
+<text x="139" y="201">LR</text>
+<text x="197" y="201">RF</text>
+<text x="255" y="201">GB</text>
+<text x="313" y="201">MLP</text>
+<text x="371" y="201">EBM</text>
+<text x="560" y="20">Spearman rank correlation</text>
+<rect x="415" y="34" width="58" height="50" fill="#4c95e7"/>
+<text x="444" y="63" fill="#ffffff">0.56</text>
+<rect x="473" y="34" width="58" height="50" fill="#4b95e7"/>
+<text x="502" y="63" fill="#ffffff">0.56</text>
+<rect x="531" y="34" width="58" height="50" fill="#4792e7"/>
+<text x="560" y="63" fill="#ffffff">0.57</text>
+<rect x="589" y="34" width="58" height="50" fill="#579cea"/>
+<text x="618" y="63" fill="#191919">0.53</text>
+<rect x="647" y="34" width="58" height="50" fill="#4f97e8"/>
+<text x="676" y="63" fill="#191919">0.55</text>
+<rect x="415" y="84" width="58" height="50" fill="#206fca"/>
+<text x="444" y="113" fill="#ffffff">0.74</text>
+<rect x="473" y="84" width="58" height="50" fill="#206ec9"/>
+<text x="502" y="113" fill="#ffffff">0.75</text>
+<rect x="531" y="84" width="58" height="50" fill="#2273d1"/>
+<text x="560" y="113" fill="#ffffff">0.72</text>
+<rect x="589" y="84" width="58" height="50" fill="#267de0"/>
+<text x="618" y="113" fill="#ffffff">0.66</text>
+<rect x="647" y="84" width="58" height="50" fill="#2172d0"/>
+<text x="676" y="113" fill="#ffffff">0.72</text>
+<rect x="415" y="134" width="58" height="50" fill="#2171cd"/>
+<text x="444" y="163" fill="#ffffff">0.73</text>
+<rect x="473" y="134" width="58" height="50" fill="#2172cf"/>
+<text x="502" y="163" fill="#ffffff">0.72</text>
+<rect x="531" y="134" width="58" height="50" fill="#247bdd"/>
+<text x="560" y="163" fill="#ffffff">0.68</text>
+<rect x="589" y="134" width="58" height="50" fill="#2070cc"/>
+<text x="618" y="163" fill="#ffffff">0.73</text>
+<rect x="647" y="134" width="58" height="50" fill="#257de0"/>
+<text x="676" y="163" fill="#ffffff">0.67</text>
+<text x="444" y="201">LR</text>
+<text x="502" y="201">RF</text>
+<text x="560" y="201">GB</text>
+<text x="618" y="201">MLP</text>
+<text x="676" y="201">EBM</text>
+</svg>
