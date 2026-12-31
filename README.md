@@ -4,11 +4,11 @@ A comparative evaluation of the faithfulness, stability and agreement of feature
 
 **Author:** Noor E Muneeba, M.Sc. Computer Engineering, Istanbul Arel University  
 **Course:** YCEN105 Essentials of Data Mining (Dr. Anıl Sezgin, Assistant Professor)  
-**Paper:** [PDF](paper/NoorEMuneeba_Final_Paper.pdf) · [Word](paper/NoorEMuneeba_Final_Paper.docx)
+**Paper:** [PDF](NoorEMuneeba_Final_Paper.pdf)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorEMuneeba/xai-tabular-comparison/blob/main/notebooks/XAI_Tabular_Comparison.ipynb)
 
-![Research framework](results/figures/research_framework.png)
+![Research framework](results/figures/research_framework.svg)
 
 ## Research questions
 
@@ -23,16 +23,17 @@ A comparative evaluation of the faithfulness, stability and agreement of feature
 
 When the true formula is explained, SHAP gives no credit to irrelevant features at any correlation level. A trained random forest gives them 5.6% of the credit without correlation and 27.5% at a correlation of 0.9, while its ROC-AUC hardly changes.
 
-![Synthetic results](results/figures/fig5_synthetic.png)
+![Synthetic results](results/figures/fig5_synthetic.svg)
 
 ## Repository structure
 
 ```
-notebooks/   Colab notebook with all experiments
-analysis/    extra tests computed from the saved results
-results/     tables (CSV), raw per-instance results, configuration
-  figures/   all figures (PNG, 300 dpi)
-paper/       final paper (PDF and Word)
+NoorEMuneeba_Final_Paper.pdf   final paper
+notebooks/                     Colab notebook with all experiments
+analysis/                      extra tests computed from the saved results
+results/                       result tables (CSV and Markdown)
+  figures/                     all figures (SVG)
+  raw_results.zip              raw per-instance results and full-precision files
 ```
 
 ## How to reproduce
@@ -44,6 +45,7 @@ paper/       final paper (PDF and Word)
 ```bash
 pip install -r requirements.txt
 jupyter notebook notebooks/XAI_Tabular_Comparison.ipynb
+unzip -o results/raw_results.zip -d results
 python analysis/extra_tests.py results   # ROC-AUC differences and chance-corrected agreement
 ```
 
@@ -53,18 +55,18 @@ Datasets are downloaded automatically. The random seed is 42; run times differ b
 
 | Paper | File in `results/` |
 |---|---|
-| Table 2 | `T1_datasets.csv` |
+| Table 2 | `ADDITIONAL_TABLES.md` |
 | Tables 3 and 4 | `T2_performance.csv` |
 | Table 5 | `T3_cross_validation.csv` |
-| Table 6 | `T4_preprocessing.csv` |
-| Table 7 | `T5_grid_search.csv`, `T5b_grid_range.csv` |
-| Table 8 | `T2_performance.csv`, `T11_explanation_cost.csv` |
+| Table 6 | `ADDITIONAL_TABLES.md` |
+| Table 7 | `T5_grid_search.csv`, `ADDITIONAL_TABLES.md` |
+| Table 8 | `T2_performance.csv`, `ADDITIONAL_TABLES.md` |
 | Table 9 | `T7_class_level.csv` |
-| Table 10 | `raw_agreement.csv`, `T20_chance_corrected_agreement.csv` |
+| Table 10 | `T10_agreement.csv`, `ADDITIONAL_TABLES.md` |
 | Table 11 | `T17_synthetic.csv`, `T18_synthetic_agreement.csv` |
-| Table 12 | `T19_auc_differences.csv` |
+| Table 12 | `ADDITIONAL_TABLES.md` |
 | Table A1 | `T8_faithfulness.csv`, `T13_wilcoxon.csv` |
-| Figure 3 | `T16_explainer_settings.csv` |
+| Figure 3 | `ADDITIONAL_TABLES.md` |
 | Figure 5 | `T9_stability.csv` |
 
 ## Data

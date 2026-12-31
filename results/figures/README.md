@@ -1,3 +1,3 @@
 # Figures
 
-All figures of the paper (PNG, 300 dpi). They are created by the notebook in `notebooks/`; `research_framework.png` is the study overview.
+All figures of the study (SVG). They are drawn from the result tables with the plotting code of the notebook; `research_framework.svg` is the study overview.
